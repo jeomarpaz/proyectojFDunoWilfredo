@@ -1,0 +1,16 @@
+# Ignorar el entorno virtual de Python
+.venv
+venv
+env
+/venv/
+/env/
+
+# Ignorar archivos de Python compilados
+*.pyc
+__pycache__/
+
+# Ignorar archivos de IDEs (como VSCode, PyCharm)
+.idea/
+.vscode/
+
+# Ignorar archivos específicos si tu proyecto los genera
